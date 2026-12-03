@@ -72,7 +72,7 @@ Only verified public repositories from [`yashsingh300706`](https://github.com/ya
   <div align="center">
     <img src="assets/sakuga-vfx-demo.gif" alt="Recorded loop of the Option A interactive Sakuga VFX impact burst button, overdrive toggle, and threshold slider" width="600" />
     <br />
-    <sub>Interactive spring-physics &amp; burst concepts adapted from <a href="https://github.com/finktheartist/sakuga-vfx">finktheartist/sakuga-vfx</a> (MIT License). Source in <code>docs/</code>.</sub>
+    <sub>Interactive spring-physics &amp; burst concepts adapted from <a href="https://github.com/finktheartist/sakuga-vfx">finktheartist/sakuga-vfx</a> (MIT License). <a href="https://yashsingh300706.github.io/yashsingh300706/">Open Live Mini-Portfolio →</a></sub>
   </div>
 </details>
 
@@ -128,6 +128,7 @@ Only verified public repositories from [`yashsingh300706`](https://github.com/ya
 <!-- SECTION 6: CONTACT AND FOOTER -->
 ## 05 // Connect
 
+- **Interactive Mini-Portfolio:** [yashsingh300706.github.io/yashsingh300706](https://yashsingh300706.github.io/yashsingh300706/)
 - **GitHub:** [github.com/yashsingh300706](https://github.com/yashsingh300706)
 - **LinkedIn:** [linkedin.com/in/suryansh-singh-aa12132a4](https://www.linkedin.com/in/suryansh-singh-aa12132a4/)
 - **Email:** [mailboxsuryansh@gmail.com](mailto:mailboxsuryansh@gmail.com)
