@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-labelledby="skTitle skDesc">
+  <title id="skTitle">Verified Technical Skills Panel (light)</title>
+  <desc id="skDesc">Three-column technical skills panel listing verified programming languages, cybersecurity and computer science core areas, and tools without invented percentages.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }</style>
+  <rect x="0" y="0" width="1200" height="264" rx="16" fill="#f8f7fc"/>
+  
+  <g>
+    <rect x="24" y="22" width="376" height="214" rx="12" fill="#ffffff" stroke="#e5dce8" stroke-width="1.5"/>
+    <path d="M24,34 Q24,22 36,22 L388,22 Q400,22 400,34 L400,64 L24,64 Z" fill="#f4f1fa"/>
+    <line x1="24" y1="64" x2="400" y2="64" stroke="#e5dce8"/>
+    <circle cx="46" cy="43" r="5" fill="#d91b6e"/>
+    <text x="60" y="47" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1.2" fill="#171725">PROGRAMMING LANGUAGES</text>
+    <rect x="350" y="30" width="34" height="24" rx="5" fill="#f3eef9" stroke="#d91b6e" stroke-opacity="0.7"/>
+    <text x="367" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f472b6">防</text>
+    
+    <rect x="40" y="98" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="40" y="98" width="4" height="52" rx="2" fill="#d91b6e"/>
+    <text x="56" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">Python</text>
+    <text x="56" y="138" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">Verified in python-project (13 scripts)</text>
+    <rect x="40" y="162" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="40" y="162" width="4" height="52" rx="2" fill="#d91b6e"/>
+    <text x="56" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">C++</text>
+    <text x="56" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">Verified in code (8 OOP programs)</text>
+  </g>
+  <g>
+    <rect x="412" y="22" width="376" height="214" rx="12" fill="#ffffff" stroke="#e5dce8" stroke-width="1.5"/>
+    <path d="M412,34 Q412,22 424,22 L776,22 Q788,22 788,34 L788,64 L412,64 Z" fill="#f4f1fa"/>
+    <line x1="412" y1="64" x2="788" y2="64" stroke="#e5dce8"/>
+    <circle cx="434" cy="43" r="5" fill="#0284c7"/>
+    <text x="448" y="47" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1.2" fill="#171725">CYBERSECURITY &amp; CS CORE</text>
+    <rect x="738" y="30" width="34" height="24" rx="5" fill="#f3eef9" stroke="#0284c7" stroke-opacity="0.7"/>
+    <text x="755" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f472b6">検知</text>
+    
+    <rect x="428" y="98" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="428" y="98" width="4" height="52" rx="2" fill="#0284c7"/>
+    <text x="444" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">Cybersecurity &amp; Forensics</text>
+    <text x="444" y="138" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">B.Tech–M.Tech track &amp; internship offer</text>
+    <rect x="428" y="162" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="428" y="162" width="4" height="52" rx="2" fill="#0284c7"/>
+    <text x="444" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">Digital Logic Design &amp; OOP</text>
+    <text x="444" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">Verified in coursework programs</text>
+  </g>
+  <g>
+    <rect x="800" y="22" width="376" height="214" rx="12" fill="#ffffff" stroke="#e5dce8" stroke-width="1.5"/>
+    <path d="M800,34 Q800,22 812,22 L1164,22 Q1176,22 1176,34 L1176,64 L800,64 Z" fill="#f4f1fa"/>
+    <line x1="800" y1="64" x2="1176" y2="64" stroke="#e5dce8"/>
+    <circle cx="822" cy="43" r="5" fill="#f472b6"/>
+    <text x="836" y="47" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1.2" fill="#171725">TOOLS &amp; PROFILE</text>
+    <rect x="1126" y="30" width="34" height="24" rx="5" fill="#f3eef9" stroke="#f472b6" stroke-opacity="0.7"/>
+    <text x="1143" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f472b6">守</text>
+    
+    <rect x="816" y="98" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="816" y="98" width="4" height="52" rx="2" fill="#f472b6"/>
+    <text x="832" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">Git &amp; GitHub</text>
+    <text x="832" y="138" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">Public repository history</text>
+    <rect x="816" y="162" width="344" height="52" rx="8" fill="#f8f7fc" stroke="#e5dce8"/>
+    <rect x="816" y="162" width="4" height="52" rx="2" fill="#f472b6"/>
+    <text x="832" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171725">Foreign Languages · English</text>
+    <text x="832" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">Verified on LinkedIn profile</text>
+  </g>
+  <text x="600" y="254" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">ALL ITEMS VERIFIED FROM PUBLIC GITHUB REPOSITORIES &amp; LINKEDIN  //  NO FABRICATED SKILL PERCENTAGES</text>
+</svg>

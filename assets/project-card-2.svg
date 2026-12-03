@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 232" width="580" height="232" role="img" aria-labelledby="pTitle2 pDesc2">
+  <title id="pTitle2">code — C++ OOP PRACTICE // 02 (dark)</title>
+  <desc id="pDesc2">8 C++ object-oriented console modules modeling Student, Employee, Book, Account, Person, Marks, Rectangle &amp; Mobile. Repository: github.com/yashsingh300706/code</desc>
+  <defs>
+    <linearGradient id="cardRim2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18e3ff"/>
+      <stop offset="50%" stop-color="#303047"/>
+      <stop offset="100%" stop-color="#ff2e88"/>
+    </linearGradient>
+    <linearGradient id="shimmer2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18e3ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff2e88" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#18e3ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip2">
+      <rect x="8" y="8" width="564" height="216" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .shimmer-bar { animation: sweep 6.5s ease-in-out infinite; }
+    @keyframes sweep {
+      0%, 20% { transform: translateX(-620px); opacity: 0; }
+      50% { opacity: 1; }
+      80%, 100% { transform: translateX(620px); opacity: 0; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="8" y="8" width="564" height="216" rx="14" fill="#121222" stroke="url(#cardRim2)" stroke-width="2"/>
+  <g clip-path="url(#cardClip2)">
+    <!-- Decorative diagonal corner slash -->
+    <polygon points="468,8 572,8 572,110" fill="#18e3ff" opacity="0.1"/>
+    <line x1="485" y1="8" x2="572" y2="95" stroke="#18e3ff" stroke-width="1.5" opacity="0.65"/>
+    <!-- Subtle shimmer sweep -->
+    <polygon points="-140,8 20,8 -40,224 -200,224" fill="url(#shimmer2)" class="shimmer-bar"/>
+  </g>
+
+  <!-- Category tag + kanji stamp -->
+  <rect x="28" y="26" width="246" height="24" rx="5" fill="#181830" stroke="#303047"/>
+  <circle cx="42" cy="38" r="4" fill="#18e3ff"/>
+  <text x="54" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#ff2e88">C++ OOP PRACTICE // 02</text>
+
+  <rect x="514" y="24" width="38" height="28" rx="6" fill="#181830" stroke="#18e3ff" stroke-opacity="0.7"/>
+  <text x="533" y="43" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffb7d5">守</text>
+
+  <!-- Project Title & verified description -->
+  <text x="28" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#f8f7fc">code</text>
+  <text x="28" y="114" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a8a8bd">github.com/yashsingh300706/code</text>
+  <text x="28" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f8f7fc" opacity="0.92">8 C++ object-oriented console modules modeling Student,</text>
+  <text x="28" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a8a8bd">Employee, Book, Account, Person, Marks, Rectangle &amp; Mobile.</text>
+
+  <!-- Tech pills -->
+
+    <rect x="28" y="180" width="72" height="26" rx="6" fill="#181830" stroke="#18e3ff" stroke-opacity="0.7"/>
+    <text x="64.0" y="197" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#f8f7fc">C++</text>
+
+    <rect x="110" y="180" width="72" height="26" rx="6" fill="#181830" stroke="#18e3ff" stroke-opacity="0.7"/>
+    <text x="146.0" y="197" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#f8f7fc">OOP</text>
+
+    <rect x="192" y="180" width="87" height="26" rx="6" fill="#181830" stroke="#18e3ff" stroke-opacity="0.7"/>
+    <text x="235.5" y="197" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#f8f7fc">Classes</text>
+
+  <text x="550" y="197" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#ff2e88">OPEN REPO →</text>
+</svg>

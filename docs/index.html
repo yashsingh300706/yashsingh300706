@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Suryansh Singh — Cybersecurity &amp; Digital Forensics Portfolio</title>
+  <meta name="description" content="Option A Neon Magenta &amp; Cyan Night City portfolio for Suryansh Singh (yashsingh300706) — B.Tech-M.Tech CSE (Cybersecurity) at UPSIFS Lucknow.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient drifting sakura canvas & top-layer Sakuga impact VFX canvas -->
+  <canvas id="sakura-canvas" class="fx-canvas fx-sakura" aria-hidden="true"></canvas>
+  <canvas id="vfx-canvas" class="fx-canvas fx-vfx" aria-hidden="true"></canvas>
+
+  <header class="hud-header">
+    <div class="hud-header-inner">
+      <a href="#hero" class="brand-badge" aria-label="Suryansh Singh home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-code">OP-01 // SURYANSH</span>
+      </a>
+
+      <nav class="hud-nav" aria-label="Primary navigation">
+        <a href="#about">Status</a>
+        <a href="#projects">Projects</a>
+        <a href="#sakuga-lab">VFX Lab</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Milestones</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">LIGHT</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: ANIMATED HERO -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-name">
+      <div class="hero-skyline" aria-hidden="true">
+        <svg viewBox="0 0 1200 220" preserveAspectRatio="none" class="skyline-svg">
+          <rect x="0" y="130" width="75" height="90" class="bld-back"/>
+          <rect x="70" y="95" width="60" height="125" class="bld-front"/>
+          <rect x="135" y="145" width="85" height="75" class="bld-back"/>
+          <rect x="230" y="80" width="52" height="140" class="bld-front"/>
+          <rect x="890" y="90" width="65" height="130" class="bld-back"/>
+          <rect x="965" y="65" width="56" height="155" class="bld-front"/>
+          <rect x="1030" y="120" width="75" height="100" class="bld-back"/>
+          <rect x="1110" y="85" width="90" height="135" class="bld-front"/>
+          <line x1="0" y1="205" x2="1200" y2="205" class="horizon-line"/>
+        </svg>
+      </div>
+
+      <div class="hero-speedlines" aria-hidden="true">
+        <span class="sline sline-1"></span>
+        <span class="sline sline-2"></span>
+        <span class="sline sline-3"></span>
+        <span class="sline sline-4"></span>
+      </div>
+
+      <div class="hero-burst-emblem" aria-hidden="true">
+        <svg viewBox="0 0 260 260" class="burst-svg">
+          <circle cx="130" cy="130" r="108" class="burst-ring-outer"/>
+          <circle cx="130" cy="130" r="76" class="burst-ring-inner"/>
+          <polygon points="130,14 146,94 214,46 170,112 246,122 174,146 226,204 152,172 162,246 130,180 98,246 108,172 34,204 86,146 14,122 90,112 46,46 114,94" class="burst-star"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="kanji-strip" aria-label="Security pillars: Defense, Detection, Guard">
+          <span class="kanji-pill"><strong>防</strong> DEFENSE</span>
+          <span class="kanji-pill"><strong>検知</strong> DETECTION</span>
+          <span class="kanji-pill"><strong>守</strong> GUARD</span>
+        </div>
+
+        <div class="hero-title-wrap">
+          <span class="hero-smear smear-m" aria-hidden="true">SURYANSH SINGH</span>
+          <span class="hero-smear smear-c" aria-hidden="true">SURYANSH SINGH</span>
+          <h1 id="hero-name" class="hero-title">SURYANSH SINGH</h1>
+        </div>
+
+        <p class="hero-subtitle">B.TECH – M.TECH CSE (CYBERSECURITY) &nbsp;•&nbsp; UPSIFS LUCKNOW</p>
+        <p class="hero-meta">Cybersecurity &amp; Digital Forensics &nbsp;·&nbsp; Python &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Lucknow, India</p>
+
+        <div class="hero-actions">
+          <button type="button" class="sakuga-btn sakuga-btn-primary" data-sakuga-burst="hero">
+            <span class="btn-tag">ドン!</span>
+            <span>TRIGGER IMPACT BURST</span>
+          </button>
+          <a href="#projects" class="sakuga-btn sakuga-btn-ghost">EXPLORE REPOSITORIES →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT & STATUS HUD -->
+    <section id="about" class="section-block" aria-labelledby="about-heading">
+      <div class="section-head">
+        <span class="section-kicker">01 // CHARACTER STATUS HUD</span>
+        <h2 id="about-heading">About &amp; Operator Telemetry</h2>
+      </div>
+
+      <div class="hud-grid">
+        <article class="hud-card hud-bio">
+          <div class="hud-card-top">
+            <span class="hud-tag">OPERATOR PROFILE</span>
+            <span class="hud-kanji">防</span>
+          </div>
+          <p class="lead-copy">
+            I am <strong>Suryansh Singh</strong> (<code>@yashsingh300706</code>), an integrated
+            <strong>B.Tech – M.Tech CSE (Cybersecurity)</strong> student at the
+            <strong>Uttar Pradesh State Institute of Forensic Science (UPSIFS)</strong> in Lucknow, India (2025–2030).
+          </p>
+          <p class="muted-copy">
+            My public work spans foundational Python scripting, C++ object-oriented programming, and
+            cybersecurity &amp; digital forensics coursework. Resume details will be synced once uploaded;
+            every entry shown here is verified directly from GitHub and LinkedIn.
+          </p>
+          <dl class="telemetry-list">
+            <div><dt>Location</dt><dd>Lucknow, Uttar Pradesh, India</dd></div>
+            <div><dt>Program</dt><dd>B.Tech – M.Tech CSE (Cybersecurity)</dd></div>
+            <div><dt>Institution</dt><dd>UPSIFS (Aug 2025 – Aug 2030)</dd></div>
+            <div><dt>Internship Offer</dt><dd>TechnoHacks Solutions Pvt. Ltd. (May 2026)</dd></div>
+          </dl>
+        </article>
+
+        <aside class="hud-card hud-gauges" aria-label="Decorative HUD telemetry bars">
+          <div class="hud-card-top">
+            <span class="hud-tag">DECORATIVE HUD TELEMETRY</span>
+            <span class="hud-kanji">検知</span>
+          </div>
+          <p class="gauge-note">Animated anime-HUD telemetry (purely decorative; no fabricated skill percentages).</p>
+          <div class="gauge-row">
+            <span>SYS.PULSE</span>
+            <div class="gauge-track"><div class="gauge-fill gf-cyan" style="--w:78%"></div></div>
+          </div>
+          <div class="gauge-row">
+            <span>DEF.GRID</span>
+            <div class="gauge-track"><div class="gauge-fill gf-mag" style="--w:66%"></div></div>
+          </div>
+          <div class="gauge-row">
+            <span>FORENSICS</span>
+            <div class="gauge-track"><div class="gauge-fill gf-sak" style="--w:84%"></div></div>
+          </div>
+          <div class="gauge-row">
+            <span>CODE.LOOP</span>
+            <div class="gauge-track"><div class="gauge-fill gf-cyan" style="--w:72%"></div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROJECT SHOWCASE -->
+    <section id="projects" class="section-block" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <span class="section-kicker">02 // VERIFIED REPOSITORIES</span>
+        <h2 id="projects-heading">Project Showcase</h2>
+        <p class="section-sub">Only verified public repositories from <code>github.com/yashsingh300706</code> are displayed.</p>
+      </div>
+
+      <div class="projects-grid">
+        <a class="project-card project-magenta" href="https://github.com/yashsingh300706/python-project" target="_blank" rel="noopener noreferrer">
+          <div class="project-card-head">
+            <span class="cat-badge">PYTHON FUNDAMENTALS // 01</span>
+            <span class="hud-kanji">検知</span>
+          </div>
+          <h3>python-project</h3>
+          <p>
+            13 Python scripts practicing Fibonacci sequence generators, factorial computation,
+            string transformations, list deduplication, punctuation stripping, and dictionary mutability vs. rebinding.
+          </p>
+          <div class="project-foot">
+            <ul class="tech-pills" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Algorithms</li>
+              <li>CLI</li>
+            </ul>
+            <span class="repo-cta">View Repository →</span>
+          </div>
+        </a>
+
+        <a class="project-card project-cyan" href="https://github.com/yashsingh300706/code" target="_blank" rel="noopener noreferrer">
+          <div class="project-card-head">
+            <span class="cat-badge">C++ OOP PRACTICE // 02</span>
+            <span class="hud-kanji">守</span>
+          </div>
+          <h3>code</h3>
+          <p>
+            8 C++ object-oriented programming modules implementing class encapsulation and console I/O
+            across <code>Student</code>, <code>Employee</code>, <code>Book</code>, <code>Account</code>,
+            <code>Person</code>, <code>Marks</code>, <code>Rectangle</code>, and <code>Mobile</code>.
+          </p>
+          <div class="project-foot">
+            <ul class="tech-pills" aria-label="Technologies used">
+              <li>C++</li>
+              <li>OOP</li>
+              <li>Classes</li>
+            </ul>
+            <span class="repo-cta">View Repository →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE SAKUGA VFX LAB -->
+    <section id="sakuga-lab" class="section-block" aria-labelledby="lab-heading">
+      <div class="section-head">
+        <span class="section-kicker">03 // SAKUGA INTERACTION LAB</span>
+        <h2 id="lab-heading">Interactive Sakuga VFX Controls</h2>
+        <p class="section-sub">
+          Spring-physics squash &amp; overshoot, neon impact bursts, and smear feedback
+          (adapting concepts from <a href="https://github.com/finktheartist/sakuga-vfx" target="_blank" rel="noopener noreferrer">finktheartist/sakuga-vfx</a>, MIT).
+        </p>
+      </div>
+
+      <div class="lab-panel" id="vfx-lab-panel">
+        <div class="lab-control-card">
+          <div class="lab-label-row">
+            <span class="hud-tag">IMPACT TRIGGER</span>
+            <span id="burst-counter" class="lab-readout">BURSTS: 0</span>
+          </div>
+          <p class="muted-copy">Fires an Option A magenta/cyan impact star, shockwave ring, and crystal shards with spring overshoot.</p>
+          <button id="lab-burst-btn" type="button" class="sakuga-btn sakuga-btn-primary" data-sakuga-burst="lab">
+            <span class="btn-tag">ドン!</span>
+            <span>FIRE IMPACT BURST</span>
+          </button>
+        </div>
+
+        <div class="lab-control-card">
+          <div class="lab-label-row">
+            <span class="hud-tag">DEFENSE OVERDRIVE</span>
+            <span id="toggle-state-label" class="lab-readout">STANDBY</span>
+          </div>
+          <p class="muted-copy">Smear-sliding animated toggle that activates neon defense grid feedback and splash particles.</p>
+          <button id="lab-toggle" type="button" role="switch" aria-checked="false" class="sakuga-toggle" aria-label="Toggle Defense Overdrive">
+            <span class="toggle-track">
+              <span class="toggle-fill"></span>
+              <span class="toggle-thumb"></span>
+            </span>
+            <span class="toggle-text">防 GUARD MODE</span>
+          </button>
+        </div>
+
+        <div class="lab-control-card">
+          <div class="lab-label-row">
+            <label for="lab-slider" class="hud-tag">THRESHOLD SLIDER</label>
+            <span id="slider-readout" class="lab-readout">65 // HIGH</span>
+          </div>
+          <p class="muted-copy">Adjusts detection threshold, burst spike density, and sakura wind velocity.</p>
+          <div class="slider-wrap">
+            <input id="lab-slider" class="sakuga-slider" type="range" min="10" max="100" value="65" aria-label="Detection threshold intensity">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TECHNICAL SKILLS -->
+    <section id="skills" class="section-block" aria-labelledby="skills-heading">
+      <div class="section-head">
+        <span class="section-kicker">04 // VERIFIED ARSENAL</span>
+        <h2 id="skills-heading">Technical Skills &amp; Focus Areas</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="hud-card-top">
+            <span class="hud-tag">PROGRAMMING LANGUAGES</span>
+            <span class="hud-kanji">防</span>
+          </div>
+          <ul class="skill-list">
+            <li><strong>Python</strong> <span>13 verified scripts in <code>python-project</code></span></li>
+            <li><strong>C++</strong> <span>8 verified OOP programs in <code>code</code></span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="hud-card-top">
+            <span class="hud-tag">CYBERSECURITY &amp; CS CORE</span>
+            <span class="hud-kanji">検知</span>
+          </div>
+          <ul class="skill-list">
+            <li><strong>Cybersecurity &amp; Digital Forensics</strong> <span>UPSIFS track &amp; internship offer</span></li>
+            <li><strong>Digital Logic Design &amp; OOP</strong> <span>Verified in coursework modules</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="hud-card-top">
+            <span class="hud-tag">TOOLS &amp; PROFILE</span>
+            <span class="hud-kanji">守</span>
+          </div>
+          <ul class="skill-list">
+            <li><strong>Git &amp; GitHub</strong> <span>Public repository version control</span></li>
+            <li><strong>English &amp; Foreign Languages</strong> <span>Listed on LinkedIn profile</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 6: ACHIEVEMENTS & MILESTONES -->
+    <section id="achievements" class="section-block" aria-labelledby="ach-heading">
+      <div class="section-head">
+        <span class="section-kicker">05 // VERIFIED MILESTONES</span>
+        <h2 id="ach-heading">Education &amp; Experience</h2>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="milestone-card milestone-cyan">
+          <div class="milestone-meta">AUG 2025 – AUG 2030 &nbsp;·&nbsp; LINKEDIN EDUCATION</div>
+          <h3>B.Tech – M.Tech in CSE (Cybersecurity)</h3>
+          <p>Uttar Pradesh State Institute of Forensic Science (UPSIFS), Lucknow</p>
+        </article>
+
+        <article class="milestone-card milestone-magenta">
+          <div class="milestone-meta">31-MAY-2026 &nbsp;·&nbsp; LINKEDIN ACTIVITY POST</div>
+          <h3>Cybersecurity &amp; Digital Forensics Intern (Offer)</h3>
+          <p>TechnoHacks Solutions Pvt. Ltd. &nbsp;·&nbsp; Offer Ref: <code>TH0626B140</code></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CONTACT & FOOTER -->
+    <section id="contact" class="section-block" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <span class="section-kicker">06 // COMMS UPLINK</span>
+        <h2 id="contact-heading">Connect</h2>
+      </div>
+
+      <div class="contact-row">
+        <a class="contact-card" href="https://github.com/yashsingh300706" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">GITHUB</span>
+          <strong>github.com/yashsingh300706</strong>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/suryansh-singh-aa12132a4/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">LINKEDIN</span>
+          <strong>in/suryansh-singh-aa12132a4</strong>
+        </a>
+        <a class="contact-card" href="mailto:mailboxsuryansh@gmail.com">
+          <span class="contact-label">EMAIL</span>
+          <strong>mailboxsuryansh@gmail.com</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-tagline">BUILDING IN CYBERSECURITY, DIGITAL FORENSICS &amp; SYSTEMS FUNDAMENTALS</p>
+    <p class="footer-meta">
+      防 DEFENSE · 検知 DETECTION · 守 GUARD &nbsp;//&nbsp; SURYANSH SINGH &nbsp;·&nbsp;
+      <a href="NOTICE">MIT VFX Notice</a>
+    </p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hudTitle hudDesc">
+  <title id="hudTitle">Operator Status HUD — Suryansh Singh (light)</title>
+  <desc id="hudDesc">Anime-game inspired status HUD displaying verified academic status, location, internship offer, and verified technical skills for Suryansh Singh.</desc>
+  <defs>
+    <linearGradient id="hudHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d91b6e" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .scan-ring { transform-origin: 122px 175px; animation: slowSpin 18s linear infinite; }
+    @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="12" y="10" width="1176" height="300" rx="16" fill="#ffffff" stroke="#e5dce8" stroke-width="1.5"/>
+  <path d="M12,26 Q12,10 28,10 L1172,10 Q1188,10 1188,26 L1188,56 L12,56 Z" fill="url(#hudHeader)"/>
+  <line x1="12" y1="56" x2="1188" y2="56" stroke="#e5dce8" stroke-width="1.2"/>
+
+  <!-- Header bar -->
+  <polygon points="30,24 44,24 38,42 24,42" fill="#d91b6e"/>
+  <text x="54" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="800" letter-spacing="2" fill="#171725">CHARACTER STATUS HUD // SURYANSH SINGH</text>
+  <rect x="968" y="21" width="198" height="24" rx="4" fill="#f3eef9" stroke="#0284c7" stroke-opacity="0.6"/>
+  <text x="1067" y="37" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#0284c7">検知 // VERIFIED TELEMETRY</text>
+
+  <!-- Left Crest / Cyber Shield Emblem -->
+  <g>
+    <rect x="34" y="76" width="176" height="212" rx="12" fill="#f4f1fa" stroke="#e5dce8"/>
+    <circle cx="122" cy="175" r="56" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="10 6" class="scan-ring" opacity="0.75"/>
+    <circle cx="122" cy="175" r="42" fill="#f8f7fc" stroke="#d91b6e" stroke-width="2"/>
+    <path d="M122,143 L148,155 L144,185 C142,198 132,206 122,211 C112,206 102,198 100,185 L96,155 Z"
+      fill="none" stroke="#0284c7" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="122,158 133,174 122,190 111,174" fill="#d91b6e" fill-opacity="0.82"/>
+    <text x="122" y="256" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#171725">@yashsingh300706</text>
+    <text x="122" y="274" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#f472b6">LUCKNOW, INDIA</text>
+  </g>
+
+  <!-- Center Profile Telemetry -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="234" y="96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#d91b6e">ACADEMIC &amp; ROLE PROFILE</text>
+
+    <rect x="234" y="108" width="540" height="58" rx="8" fill="#f4f1fa" stroke="#e5dce8"/>
+    <text x="250" y="131" font-size="14.5" font-weight="700" fill="#171725">B.Tech – M.Tech in CSE (Cybersecurity)</text>
+    <text x="250" y="152" font-size="12.5" fill="#626277">Uttar Pradesh State Institute of Forensic Science (UPSIFS)  ·  Aug 2025 – Aug 2030</text>
+
+    <rect x="234" y="176" width="540" height="54" rx="8" fill="#f4f1fa" stroke="#e5dce8"/>
+    <text x="250" y="199" font-size="14" font-weight="700" fill="#0284c7">Cybersecurity &amp; Digital Forensics Intern (Offer)</text>
+    <text x="250" y="218" font-size="12.5" fill="#626277">TechnoHacks Solutions Pvt. Ltd.  ·  Offer Ref TH0626B140 (31-May-2026)</text>
+
+    <!-- Verified tags -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700">
+      <rect x="234" y="246" width="76" height="28" rx="6" fill="#f3eef9" stroke="#d91b6e"/>
+      <text x="272" y="264" text-anchor="middle" fill="#171725">Python</text>
+
+      <rect x="320" y="246" width="60" height="28" rx="6" fill="#f3eef9" stroke="#0284c7"/>
+      <text x="350" y="264" text-anchor="middle" fill="#171725">C++</text>
+
+      <rect x="390" y="246" width="144" height="28" rx="6" fill="#f3eef9" stroke="#e5dce8"/>
+      <text x="462" y="264" text-anchor="middle" fill="#f472b6">Digital Forensics</text>
+
+      <rect x="544" y="246" width="122" height="28" rx="6" fill="#f3eef9" stroke="#e5dce8"/>
+      <text x="605" y="264" text-anchor="middle" fill="#171725">Cybersecurity</text>
+
+      <rect x="676" y="246" width="98" height="28" rx="6" fill="#f3eef9" stroke="#e5dce8"/>
+      <text x="725" y="264" text-anchor="middle" fill="#626277">Git / OOP</text>
+    </g>
+  </g>
+
+  <!-- Right Decorative HUD Gauges -->
+  <g>
+    <rect x="798" y="76" width="368" height="212" rx="12" fill="#f4f1fa" stroke="#e5dce8"/>
+    <text x="820" y="96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#0284c7">HUD GAUGE // DECORATIVE</text>
+
+    <text x="820" y="125" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#626277">SYS.PULSE</text>
+    <rect x="904" y="114" width="224" height="12" rx="3" fill="#ebe4f3" stroke="#e5dce8"/>
+    <rect x="906" y="116" width="168" height="8" rx="2" fill="#0284c7" opacity="0.88">
+      <animate attributeName="width" values="142;168;154;168" dur="4.2s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="820" y="159" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#626277">DEF.GRID</text>
+    <rect x="904" y="148" width="224" height="12" rx="3" fill="#ebe4f3" stroke="#e5dce8"/>
+    <rect x="906" y="150" width="144" height="8" rx="2" fill="#d91b6e" opacity="0.88">
+      <animate attributeName="width" values="118;144;130;144" dur="4.2s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="820" y="193" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#626277">FORENSIC</text>
+    <rect x="904" y="182" width="224" height="12" rx="3" fill="#ebe4f3" stroke="#e5dce8"/>
+    <rect x="906" y="184" width="182" height="8" rx="2" fill="#f472b6" opacity="0.88">
+      <animate attributeName="width" values="156;182;168;182" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="820" y="227" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#626277">CODE.LOOP</text>
+    <rect x="904" y="216" width="224" height="12" rx="3" fill="#ebe4f3" stroke="#e5dce8"/>
+    <rect x="906" y="218" width="156" height="8" rx="2" fill="#0284c7" opacity="0.88">
+      <animate attributeName="width" values="130;156;142;156" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="820" y1="252" x2="1144" y2="252" stroke="#e5dce8"/>
+    <text x="820" y="272" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#626277">STATUS: RESUME SYNC PENDING · NO FAKE %</text>
+  </g>
+</svg>

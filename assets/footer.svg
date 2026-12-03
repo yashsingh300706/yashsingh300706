@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="1200" height="164" role="img" aria-labelledby="ftTitle ftDesc">
+  <title id="ftTitle">Suryansh Singh — Night City Sakura Footer (dark)</title>
+  <desc id="ftDesc">Animated Option A footer with neon magenta and cyan streaks, subtle impact star, drifting sakura petals, and closing line.</desc>
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0b14"/>
+      <stop offset="50%" stop-color="#121222"/>
+      <stop offset="100%" stop-color="#0b0b14"/>
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect x="12" y="8" width="1176" height="148" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .ft-star { transform-origin: 600px 58px; animation: ftPulse 6s ease-in-out infinite; }
+    @keyframes ftPulse {
+      0%, 100% { transform: scale(0.94); opacity: 0.75; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#ftClip)">
+    <rect x="12" y="8" width="1176" height="148" fill="url(#ftBg)"/>
+    <!-- Neon speed streaks -->
+    <line x1="20" y1="36" x2="360" y2="36" stroke="#ff2e88" stroke-width="2" opacity="0.6"/>
+    <line x1="70" y1="46" x2="290" y2="46" stroke="#18e3ff" stroke-width="1.2" opacity="0.5"/>
+    <line x1="840" y1="36" x2="1180" y2="36" stroke="#18e3ff" stroke-width="2" opacity="0.6"/>
+    <line x1="910" y1="46" x2="1130" y2="46" stroke="#ff2e88" stroke-width="1.2" opacity="0.5"/>
+
+    <!-- Subtle central impact star -->
+    <g class="ft-star">
+      <polygon points="600,26 607,49 630,58 607,67 600,90 593,67 570,58 593,49" fill="#17172b" stroke="#ff2e88" stroke-width="1.6"/>
+      <circle cx="600" cy="58" r="4" fill="#18e3ff"/>
+    </g>
+
+
+  <g transform="translate(110,26) rotate(-12) scale(0.72)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#ffb7d5" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 40.0,49.5; 80.0,110.0"
+      dur="9.5s" begin="0.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="9.5s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="9.5s" begin="0.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(460,22) rotate(20) scale(0.65)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#ffb7d5" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 47.5,51.8; 95.0,115.0"
+      dur="11.0s" begin="-3.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="11.0s" begin="-3.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="11.0s" begin="-3.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(880,24) rotate(-24) scale(0.75)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#ffb7d5" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 42.5,49.5; 85.0,110.0"
+      dur="10.2s" begin="-5.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="10.2s" begin="-5.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="10.2s" begin="-5.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(1090,30) rotate(14) scale(0.62)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#ff2e88" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 35.0,47.2; 70.0,105.0"
+      dur="12.0s" begin="-1.5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="12.0s" begin="-1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="12.0s" begin="-1.5s" repeatCount="indefinite"/>
+  </g>
+  </g>
+
+  <rect x="12" y="8" width="1176" height="148" rx="14" fill="none" stroke="#303047" stroke-width="1.5"/>
+  <text x="600" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.4" fill="#f8f7fc">BUILDING IN CYBERSECURITY, DIGITAL FORENSICS &amp; SYSTEMS FUNDAMENTALS</text>
+  <text x="600" y="138" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#ffb7d5">防 DEFENSE · 検知 DETECTION · 守 GUARD  //  SURYANSH SINGH</text>
+</svg>

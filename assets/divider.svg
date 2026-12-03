@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Neon sakuga section divider (dark)">
+  <defs>
+    <linearGradient id="divL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2e88" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#ff2e88"/>
+      <stop offset="100%" stop-color="#ffb7d5"/>
+    </linearGradient>
+    <linearGradient id="divR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb7d5"/>
+      <stop offset="30%" stop-color="#18e3ff"/>
+      <stop offset="100%" stop-color="#18e3ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse-core { transform-origin: 600px 22px; animation: corePulse 4s ease-in-out infinite; }
+    @keyframes corePulse {
+      0%, 100% { transform: scale(0.92) rotate(0deg); opacity: 0.85; }
+      50% { transform: scale(1.1) rotate(45deg); opacity: 1; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+  <line x1="40" y1="22" x2="565" y2="22" stroke="url(#divL)" stroke-width="2"/>
+  <line x1="635" y1="22" x2="1160" y2="22" stroke="url(#divR)" stroke-width="2"/>
+  <polygon points="540,16 560,22 540,28" fill="#ff2e88" opacity="0.7"/>
+  <polygon points="660,16 640,22 660,28" fill="#18e3ff" opacity="0.7"/>
+  <g class="pulse-core">
+    <polygon points="600,7 611,22 600,37 589,22" fill="#121222" stroke="#ff2e88" stroke-width="2"/>
+    <circle cx="600" cy="22" r="3.5" fill="#18e3ff"/>
+  </g>
+</svg>

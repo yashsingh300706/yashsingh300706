@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Suryansh Singh — Option A Sakuga Cyberpunk Banner (light)</title>
+  <desc id="bannerDesc">Animated night-city banner introducing Suryansh Singh, B.Tech-M.Tech CSE Cybersecurity student at UPSIFS Lucknow, featuring neon magenta and electric cyan speed lines, an impact burst, and drifting sakura petals.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f7fc"/>
+      <stop offset="55%" stop-color="#efeaf6"/>
+      <stop offset="100%" stop-color="#f8f7fc"/>
+    </linearGradient>
+    <radialGradient id="burstGlow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#d91b6e" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f8f7fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d91b6e"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="12" y="12" width="1176" height="356" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .speed-in {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 0;
+      opacity: 0.72;
+      animation: speedRush 8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .burst-core {
+      transform-origin: 600px 182px;
+      animation: impactPop 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .smear-mag {
+      animation: smearLeft 8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .smear-cyn {
+      animation: smearRight 8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .hero-snap {
+      animation: snapHero 8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .sub-reveal {
+      animation: subSlide 8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .hud-pulse {
+      animation: hudBreath 5s ease-in-out infinite;
+    }
+    @keyframes speedRush {
+      0% { stroke-dashoffset: 420; opacity: 0; }
+      12% { stroke-dashoffset: 0; opacity: 0.9; }
+      22% { opacity: 0.45; }
+      88% { stroke-dashoffset: 0; opacity: 0.55; }
+      100% { stroke-dashoffset: -120; opacity: 0.25; }
+    }
+    @keyframes impactPop {
+      0%, 10% { transform: scale(0.35) rotate(-14deg); opacity: 0; }
+      20% { transform: scale(1.08) rotate(3deg); opacity: 0.95; }
+      28% { transform: scale(0.98) rotate(0deg); opacity: 0.7; }
+      88% { transform: scale(1) rotate(0deg); opacity: 0.65; }
+      100% { transform: scale(0.96) rotate(0deg); opacity: 0.4; }
+    }
+    @keyframes smearLeft {
+      0%, 20% { transform: translateX(-80px) skewX(-24deg); opacity: 0; }
+      32% { transform: translateX(-8px) skewX(-10deg); opacity: 0.45; }
+      42%, 90% { transform: translateX(-3px) skewX(0deg); opacity: 0.24; }
+      100% { transform: translateX(-3px) skewX(0deg); opacity: 0.18; }
+    }
+    @keyframes smearRight {
+      0%, 20% { transform: translateX(80px) skewX(24deg); opacity: 0; }
+      32% { transform: translateX(8px) skewX(10deg); opacity: 0.45; }
+      42%, 90% { transform: translateX(3px) skewX(0deg); opacity: 0.24; }
+      100% { transform: translateX(3px) skewX(0deg); opacity: 0.18; }
+    }
+    @keyframes snapHero {
+      0%, 22% { transform: translateY(14px) scale(0.92); opacity: 0; }
+      36% { transform: translateY(-2px) scale(1.03); opacity: 1; }
+      45%, 100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    @keyframes subSlide {
+      0%, 44% { transform: translateY(10px); opacity: 0; }
+      58%, 100% { transform: translateY(0px); opacity: 1; }
+    }
+    @keyframes hudBreath {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="380" rx="18" fill="#f8f7fc"/>
+  <g clip-path="url(#frameClip)">
+    <rect x="12" y="12" width="1176" height="356" fill="url(#bgGrad)"/>
+    <rect x="12" y="12" width="1176" height="356" fill="url(#burstGlow)"/>
+
+    <!-- Perspective cyber horizon grid -->
+    <g stroke="#e6dff0" stroke-width="1" opacity="0.75">
+      <line x1="12" y1="300" x2="1188" y2="300"/>
+      <line x1="12" y1="324" x2="1188" y2="324"/>
+      <line x1="12" y1="352" x2="1188" y2="352"/>
+      <line x1="360" y1="300" x2="140" y2="368"/>
+      <line x1="480" y1="300" x2="360" y2="368"/>
+      <line x1="600" y1="300" x2="600" y2="368"/>
+      <line x1="720" y1="300" x2="840" y2="368"/>
+      <line x1="840" y1="300" x2="1060" y2="368"/>
+    </g>
+
+    <!-- Skyline -->
+  <rect x="0" y="230" width="68" height="150" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="62" y="200" width="56" height="180" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="112" y="245" width="74" height="135" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="180" y="178" width="52" height="202" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="228" y="222" width="80" height="158" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="305" y="192" width="62" height="188" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="850" y="188" width="66" height="192" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="912" y="228" width="72" height="152" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="980" y="165" width="58" height="215" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="1035" y="215" width="78" height="165" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="1108" y="184" width="92" height="196" fill="#dcd3ec" opacity="0.88"/>
+  <rect x="16" y="265" width="64" height="115" fill="#e8e2f3"/>
+  <rect x="86" y="240" width="72" height="140" fill="#e8e2f3"/>
+  <rect x="165" y="258" width="60" height="122" fill="#e8e2f3"/>
+  <rect x="960" y="248" width="70" height="132" fill="#e8e2f3"/>
+  <rect x="1042" y="232" width="66" height="148" fill="#e8e2f3"/>
+  <rect x="1120" y="255" width="80" height="125" fill="#e8e2f3"/>
+  <rect x="74" y="214" width="10" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="192" y="194" width="14" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="192" y="204" width="14" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="994" y="182" width="16" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="994" y="194" width="10" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="1126" y="202" width="18" height="4" fill="#0284c7" opacity="0.55"/>
+  <rect x="318" y="208" width="14" height="4" fill="#0284c7" opacity="0.55"/>
+
+    <!-- Diagonal anime speed slash frame -->
+    <polygon points="0,335 240,12 252,12 14,335" fill="#d91b6e" opacity="0.16"/>
+    <polygon points="1188,45 950,368 938,368 1176,45" fill="#0284c7" opacity="0.16"/>
+  <line class="speed-in" x1="0" y1="42" x2="340" y2="92" stroke="#d91b6e" stroke-width="2.2" stroke-linecap="round" style="animation-delay:0.0s"/>
+  <line class="speed-in" x1="0" y1="72" x2="280" y2="110" stroke="#0284c7" stroke-width="1.5" stroke-linecap="round" style="animation-delay:0.12s"/>
+  <line class="speed-in" x1="0" y1="310" x2="310" y2="265" stroke="#0284c7" stroke-width="2.0" stroke-linecap="round" style="animation-delay:0.18s"/>
+  <line class="speed-in" x1="1200" y1="48" x2="860" y2="98" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" style="animation-delay:0.08s"/>
+  <line class="speed-in" x1="1200" y1="82" x2="910" y2="120" stroke="#d91b6e" stroke-width="1.4" stroke-linecap="round" style="animation-delay:0.2s"/>
+  <line class="speed-in" x1="1200" y1="320" x2="870" y2="272" stroke="#d91b6e" stroke-width="2.0" stroke-linecap="round" style="animation-delay:0.14s"/>
+
+    <!-- Central sakuga impact burst -->
+    <g class="burst-core">
+      <circle cx="600" cy="182" r="118" fill="none" stroke="#0284c7" stroke-width="1.4" stroke-dasharray="14 8 4 8" opacity="0.55"/>
+      <circle cx="600" cy="182" r="90" fill="none" stroke="#d91b6e" stroke-width="1.8" opacity="0.5"/>
+      <polygon points="600,56 618,136 692,84 644,154 736,158 652,190 718,248 634,218 648,298 600,228 552,298 566,218 482,248 548,190 464,158 556,154 508,84 582,136"
+        fill="none" stroke="#d91b6e" stroke-width="2" stroke-linejoin="miter" opacity="0.72"/>
+      <polygon points="600,82 612,146 668,108 632,160 704,168 638,190 688,232 622,208 630,272 600,216 570,272 578,208 512,232 562,190 496,168 568,160 532,108 588,146"
+        fill="#ffffff" fill-opacity="0.78" stroke="#0284c7" stroke-width="1.4"/>
+    </g>
+
+    <!-- Drifting sakura petals -->
+
+  <g transform="translate(160,56) rotate(-20) scale(0.9)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#f472b6" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 60.0,108.0; 120.0,240.0"
+      dur="11.5s" begin="0.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="11.5s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="11.5s" begin="0.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(390,28) rotate(15) scale(0.72)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#f472b6" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 70.0,117.0; 140.0,260.0"
+      dur="13.0s" begin="-3.5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="13.0s" begin="-3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="13.0s" begin="-3.5s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(760,44) rotate(-35) scale(0.85)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#f472b6" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 55.0,112.5; 110.0,250.0"
+      dur="12.0s" begin="-6.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="12.0s" begin="-6.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="12.0s" begin="-6.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(1020,62) rotate(22) scale(0.78)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#f472b6" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 47.5,105.8; 95.0,235.0"
+      dur="10.8s" begin="-2.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="10.8s" begin="-2.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="10.8s" begin="-2.0s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(610,20) rotate(8) scale(0.64)">
+    <path d="M0,-9 C5,-7 8,-1 5,5 C3,8 1,9 0,7 C-1,9 -3,8 -5,5 C-8,-1 -5,-7 0,-9 Z" fill="#d91b6e" fill-opacity="0.82"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0,0; 65.0,117.0; 130.0,260.0"
+      dur="14.2s" begin="-8.0s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum"
+      values="0; 28; -18" dur="14.2s" begin="-8.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.95;0.25;0.85" dur="14.2s" begin="-8.0s" repeatCount="indefinite"/>
+  </g>
+  </g>
+
+  <!-- Outer neon HUD border + corner brackets -->
+  <rect x="12" y="12" width="1176" height="356" rx="16" fill="none" stroke="#e5dce8" stroke-width="1.5"/>
+  <path d="M12,48 L12,24 Q12,12 24,12 L58,12" fill="none" stroke="#d91b6e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1142,12 L1176,12 Q1188,12 1188,24 L1188,48" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12,332 L12,356 Q12,368 24,368 L58,368" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1142,368 L1176,368 Q1188,368 1188,356 L1188,332" fill="none" stroke="#d91b6e" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Top HUD strip -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">
+    <rect x="34" y="28" width="224" height="26" rx="5" fill="#f3eef9" stroke="#e5dce8"/>
+    <circle cx="49" cy="41" r="4" fill="#0284c7" class="hud-pulse"/>
+    <text x="61" y="45" fill="#171725">OP-01 // NIGHT CITY</text>
+
+    <rect x="868" y="28" width="298" height="26" rx="5" fill="#f3eef9" stroke="#e5dce8"/>
+    <text x="1017" y="45" text-anchor="middle" fill="#f472b6">防 DEFENSE · 検知 DETECT · 守 GUARD</text>
+  </g>
+
+  <!-- Hero Typography: Smear layers + crisp snap -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="182" font-size="58" font-weight="900" letter-spacing="6" fill="#d91b6e" class="smear-mag" aria-hidden="true">SURYANSH SINGH</text>
+    <text x="600" y="182" font-size="58" font-weight="900" letter-spacing="6" fill="#0284c7" class="smear-cyn" aria-hidden="true">SURYANSH SINGH</text>
+    <text x="600" y="182" font-size="58" font-weight="900" letter-spacing="6" fill="#171725" class="hero-snap">SURYANSH SINGH</text>
+  </g>
+
+  <!-- Subtitle & verified academic track -->
+  <g class="sub-reveal" text-anchor="middle">
+    <rect x="310" y="202" width="580" height="3" rx="1.5" fill="url(#accentBar)"/>
+    <text x="600" y="232" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.6" fill="#0284c7">B.TECH – M.TECH CSE (CYBERSECURITY)  •  UPSIFS LUCKNOW</text>
+    <text x="600" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.4" fill="#626277">CYBERSECURITY  ·  DIGITAL FORENSICS  ·  PYTHON  ·  C++</text>
+  </g>
+
+  <!-- Bottom HUD telemetry tags -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">
+    <rect x="34" y="324" width="194" height="24" rx="4" fill="#f3eef9" stroke="#e5dce8"/>
+    <text x="46" y="340" fill="#626277">HANDLE:</text>
+    <text x="102" y="340" fill="#171725">yashsingh300706</text>
+
+    <rect x="972" y="324" width="194" height="24" rx="4" fill="#f3eef9" stroke="#e5dce8"/>
+    <text x="1069" y="340" text-anchor="middle" fill="#0284c7">SAKUGA HUD // 2025–2030</text>
+  </g>
+</svg>
